@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kho Nhà">
+<meta name="theme-color" content="#f2f2f7">
+<title>Kho Nhà</title>
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<script src="theme.js"></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m4 18 5-5 3 3 4-5 5 6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M4 9v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9M3 4h18v5H3zM10 13h4"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zm0 0v5h5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9m6 0h1M4 17h1m6 0h9"/><circle cx="16" cy="7" r="2.5"/><circle cx="8" cy="17" r="2.5"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4 8.2 8.2 0 1 0 20 14.5z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-4.8-8-10.6A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 8 2.4C20 15.2 12 20 12 20z"/></symbol>
+  <symbol id="i-exit" viewBox="0 0 24 24"><path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M15.5 8l4 4-4 4M19 12H9.5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 2.8V11c0 5-3.2 8-7.5 10-4.3-2-7.5-5-7.5-10V5.8zM9 12l2.2 2.2L15.2 10"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l.8 12.5h9.4L17.5 7M10 11v5M14 11v5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M8.5 5 4.5 9l4 4M5 9h9.5a5 5 0 0 1 0 10H9"/></symbol>
+  <symbol id="i-big" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h6"/></symbol>
+  <symbol id="i-small" viewBox="0 0 24 24"><path d="M4 6h6M4 12h11M4 18h16"/></symbol>
+  <symbol id="i-text" viewBox="0 0 24 24"><path d="M3.5 18 8 6l4.5 12M5 14h6M15 9.5h5.5L15 18h5.5"/></symbol>
+  <symbol id="i-updown" viewBox="0 0 24 24"><path d="M8 5v14m-3.5-3.5L8 19l3.5-3.5M16 19V5m-3.5 3.5L16 5l3.5 3.5"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8m-3 3 3 3"/></symbol>
+  <symbol id="i-devices" viewBox="0 0 24 24"><rect x="3" y="5" width="13" height="10" rx="2"/><path d="M7 19h5"/><rect x="16.5" y="9" width="5" height="10" rx="1.5" fill="var(--card)"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.5 13.9 10l6.6 2-6.6 2L12 20.5 10.1 14l-6.6-2 6.6-2z"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.7 9.5a2.4 2.4 0 1 1 3.5 2.2c-.8.4-1.2.9-1.2 1.8M12 16.5v.01"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+</svg>
+
+<main id="login" class="login" hidden>
+  <button class="icon glass theme-toggle" aria-label="Đổi sáng hoặc tối"></button>
+  <form id="login-form" class="glass">
+    <img src="icon.svg" alt="" width="76" height="76">
+    <h1>Kho Nhà</h1>
+    <p>Ảnh và file của bạn, cất trên máy tính ở nhà.</p>
+    <label for="password">Mật khẩu</label>
+    <input id="password" type="password" autocomplete="current-password" required>
+    <p id="login-error" class="error" role="alert"></p>
+    <button class="primary">Mở kho</button>
+  </form>
+</main>
+
+<div id="shell" class="shell" hidden>
+  <nav class="glass" aria-label="Điều hướng chính">
+    <div class="brand"><img src="icon.svg" alt="" width="36" height="36">Kho Nhà</div>
+    <div class="tabs" id="tabs" data-i="0"><span class="lens"></span>
+    <button data-view="library"><svg><use href="#i-photo"/></svg>Thư viện</button>
+    <button data-view="upload"><svg><use href="#i-up"/></svg>Tải lên</button>
+    <button data-view="storage"><svg><use href="#i-box"/></svg>Kho</button>
+    <button data-view="settings"><svg><use href="#i-sliders"/></svg>Cài đặt</button>
+    </div>
+    <div class="side">
+      <button id="side-usage" class="side-usage" data-view="storage"></button>
+      <div><button class="icon theme-toggle" aria-label="Đổi sáng hoặc tối"></button><button class="side-out logout"><svg><use href="#i-exit"/></svg>Đăng xuất</button></div>
+    </div>
+  </nav>
+
+  <main>
+    <section id="view-library" hidden>
+      <header class="top">
+        <button id="back" class="icon glass" aria-label="Quay lại Kho" hidden><svg><use href="#i-left"/></svg></button>
+        <h1 id="library-title">Thư viện</h1>
+        <button id="select" class="pill glass">Chọn</button>
+      </header>
+      <div id="collections" class="collections" aria-label="Bộ sưu tập"></div>
+      <div class="tools">
+        <input id="search" type="search" placeholder="Tìm theo tên file" aria-label="Tìm theo tên file">
+        <div id="kinds" class="seg" role="group" aria-label="Loại file" data-i="0"><span class="lens"></span>
+          <button data-kind="all" aria-pressed="true">Tất cả</button>
+          <button data-kind="photo" aria-pressed="false">Ảnh</button>
+          <button data-kind="video" aria-pressed="false">Video</button>
+          <button data-kind="file" aria-pressed="false">File</button>
+          <button data-kind="favorite" aria-pressed="false" aria-label="Yêu thích"><svg><use href="#i-heart"/></svg></button>
+        </div>
+        <button id="sort" class="pill sort" aria-haspopup="menu" aria-expanded="false"><svg><use href="#i-updown"/></svg><span>Mới nhất</span></button>
+      </div>
+      <div id="trash-bar" class="trash-bar" hidden><p class="note">File trong thùng rác vẫn chiếm chỗ trên máy tính.</p><button id="empty-trash" class="danger">Dọn sạch</button></div>
+      <div id="grid"></div>
+      <div id="library-empty" class="empty" hidden></div>
+      <button id="more" class="pill more" hidden>Xem thêm</button>
+    </section>
+
+    <section id="view-upload" hidden>
+      <header class="top"><h1>Tải lên</h1></header>
+      <div id="receipt" class="receipt" aria-live="polite" hidden></div>
+      <div class="pick">
+        <div class="hint"><svg><use href="#i-photo"/></svg><h2>Chuyển sang máy tính</h2><p class="note">Ảnh, video và file được cất nguyên bản.</p></div>
+        <label class="primary">Chọn ảnh và video<input id="pick-media" type="file" accept="image/*,video/*" multiple></label>
+        <label class="secondary">Chọn file khác<input id="pick-file" type="file" multiple></label>
+      </div>
+      <ul id="queue" class="queue group"></ul>
+      <div id="tips" class="tips">
+        <h2>Khi iPhone sắp đầy</h2>
+        <p>Chọn từng đợt nhỏ, tổng cộng dưới 1 GB. iPhone cần chỗ trống tạm thời để chuẩn bị file.</p>
+        <p>Giữ màn hình sáng và để trang này mở. Nếu bị ngắt, chọn lại đúng file đó để thử tải tiếp.</p>
+        <p>Muốn giữ bản gốc: trong màn hình chọn ảnh, mở Tùy chọn rồi chọn định dạng Hiện tại.</p>
+      </div>
+    </section>
+
+    <section id="view-storage" hidden>
+      <header class="top"><h1>Kho</h1></header>
+      <div id="usage" class="usage"></div>
+      <button id="open-trash" class="row"></button>
+      <div id="check" class="check"></div>
+      <h2>Các đợt đã cất</h2>
+      <ul id="batches" class="batches group"></ul>
+      <p id="folder" class="note"></p>
+    </section>
+
+    <section id="view-settings" hidden>
+      <header class="top"><h1>Cài đặt</h1></header>
+      <h2>Giao diện</h2>
+      <div class="looks" id="looks" role="group" aria-label="Chế độ màu">
+        <button data-look="light"><span class="mini light"><i></i><i></i><i></i></span>Sáng</button>
+        <button data-look="dark"><span class="mini dark"><i></i><i></i><i></i></span>Tối</button>
+        <button data-look="auto"><span class="mini auto"><i></i><i></i><i></i></span>Tự động</button>
+      </div>
+      <ul class="group list">
+        <li><button id="motion" role="switch"><span class="badge c-purple"><svg><use href="#i-spark"/></svg></span><span class="label">Hiệu ứng chuyển động</span><span class="switch"></span></button></li>
+      </ul>
+      <h2>Lưu trữ</h2>
+      <ul class="group list">
+        <li><button id="open-storage"><span class="badge c-orange"><svg><use href="#i-box"/></svg></span><span class="label">Nơi lưu ảnh và file<span id="storage-now" class="path"></span></span><svg class="chev"><use href="#i-right"/></svg></button></li>
+      </ul>
+      <h2>Bảo mật</h2>
+      <ul class="group list">
+        <li><button id="open-password"><span class="badge c-gray"><svg><use href="#i-key"/></svg></span><span class="label">Đổi mật khẩu</span><svg class="chev"><use href="#i-right"/></svg></button></li>
+        <li><button id="others"><span class="badge c-blue"><svg><use href="#i-devices"/></svg></span><span class="label">Đăng xuất thiết bị khác</span><span id="devices" class="value"></span><svg class="chev"><use href="#i-right"/></svg></button></li>
+      </ul>
+      <h2>Trợ giúp</h2>
+      <ul class="group list">
+        <li><button id="open-guide"><span class="badge c-green"><svg><use href="#i-help"/></svg></span><span class="label">Cách giải phóng iPhone</span><svg class="chev"><use href="#i-right"/></svg></button></li>
+      </ul>
+      <button class="secondary wide logout">Đăng xuất</button>
+    </section>
+
+    <footer class="foot">
+      <p>Ảnh và file chỉ nằm trên máy tính của bạn.</p>
+      <div><button data-view="library">Thư viện</button><button data-view="upload">Tải lên</button><button data-view="storage">Kho</button><button data-view="settings">Cài đặt</button></div>
+    </footer>
+  </main>
+
+  <div id="actions" class="actions glass" hidden>
+    <span id="picked"></span>
+    <button id="act-main" class="secondary"></button>
+    <button id="act-danger" class="danger"></button>
+  </div>
+</div>
+
+<dialog id="viewer" aria-label="Xem file">
+  <header><button id="v-close" class="icon glass" aria-label="Đóng"><svg><use href="#i-close"/></svg></button>
+    <div class="glass"><strong id="v-name"></strong><span id="v-info"></span></div></header>
+  <div id="v-stage"></div>
+  <footer>
+    <button id="v-prev" class="icon glass" aria-label="Trước"><svg><use href="#i-left"/></svg></button>
+    <div class="glass"><button id="v-heart" aria-label="Yêu thích" aria-pressed="false"><svg><use href="#i-heart"/></svg></button><a id="v-download" aria-label="Tải về"><svg><use href="#i-down"/></svg></a><button id="v-trash"></button></div>
+    <button id="v-next" class="icon glass" aria-label="Sau"><svg><use href="#i-right"/></svg></button>
+  </footer>
+</dialog>
+
+<dialog id="confirm" class="glass" aria-labelledby="c-title">
+  <form method="dialog">
+    <h2 id="c-title"></h2><p id="c-text"></p>
+    <div><button id="c-yes" value="yes"></button><button value="no" class="secondary">Hủy</button></div>
+  </form>
+</dialog>
+<dialog id="password-sheet" class="sheet" aria-labelledby="p-title">
+  <form id="password-form">
+    <h2 id="p-title">Đổi mật khẩu</h2>
+    <p class="note">Các thiết bị khác sẽ phải đăng nhập lại.</p>
+    <label for="p-current">Mật khẩu hiện tại</label><input id="p-current" type="password" autocomplete="current-password" required>
+    <label for="p-new">Mật khẩu mới, ít nhất 8 ký tự</label><input id="p-new" type="password" autocomplete="new-password" minlength="8" required>
+    <label for="p-again">Nhập lại mật khẩu mới</label><input id="p-again" type="password" autocomplete="new-password" required>
+    <p id="p-error" class="error" role="alert"></p>
+    <button class="primary">Đổi mật khẩu</button><button type="button" id="p-cancel" class="secondary">Hủy</button>
+  </form>
+</dialog>
+
+<dialog id="storage-sheet" class="sheet" aria-labelledby="s-title">
+  <form id="storage-form">
+    <h2 id="s-title">Đổi nơi lưu</h2>
+    <p class="note">Ảnh đã cất sẽ được chuyển theo. Mật khẩu giữ nguyên.</p>
+    <label for="s-folder">Thư mục mới</label>
+    <input id="s-folder" type="text" autocomplete="off" spellcheck="false" placeholder="D:\AnhIphone" required>
+    <button type="button" id="s-pick" class="secondary">Chọn thư mục</button>
+    <div id="s-progress" hidden><progress></progress><p class="note" role="status"></p></div>
+    <p id="s-error" class="error" role="alert"></p>
+    <button id="s-go" class="primary">Chuyển kho</button><button type="button" id="s-cancel" class="secondary">Hủy</button>
+  </form>
+</dialog>
+
+<dialog id="guide" class="sheet" aria-labelledby="g-title">
+  <div class="guide-art"><svg><use id="g-icon" href="#i-play"/></svg></div>
+  <div id="g-body"><h2 id="g-title"></h2><p id="g-text"></p></div>
+  <div class="dots" id="g-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+  <button id="g-next" class="primary"></button><button id="g-skip" class="secondary">Để sau</button>
+</dialog>
+<div id="drop" class="drop" hidden><div class="glass"><svg><use href="#i-up"/></svg><h2>Thả để cất vào kho</h2></div></div>
+<div id="toast" class="glass" role="status" hidden></div>
+</body>
+</html>
